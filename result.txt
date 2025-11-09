@@ -1,0 +1,15 @@
+make run                                                                                                                                  ─╯
+/opt/homebrew/opt/llvm/bin/clang++ -I/opt/homebrew/opt/llvm/include main.cpp -L/opt/homebrew/opt/llvm/lib -lclang -Wl,-rpath,/opt/homebrew/opt/llvm/lib -o block_analyzer
+./block_analyzer test1.cpp
+Given file:: test1.cpp
+
+Found block with local variables on line 8
+Found block with local variables on line 11
+Found block with local variables on line 15
+Found block with local variables on line 19
+Found block with local variables on line 27
+Found block with local variables on line 31
+Found block with local variables on line 34
+Found block with local variables on line 38
+Found block with local variables on line 43
+RESULT (blocks with local variables: 9)
